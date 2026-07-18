@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v1" manifestVersion="1.0">
+  <assemblyIdentity
+      type="win32"
+      name="CalculatorApp"
+      version="1.0.0.0"
+      processorArchitecture="*"/>
+
+  <description>Modular C++ Calculator (CalculatorApp.exe + CalculatorCore.dll)</description>
+
+  <!-- Common Controls v6 for themed / modern rendering -->
+  <dependency>
+    <dependentAssembly>
+      <assemblyIdentity
+          type="win32"
+          name="Microsoft.Windows.Common-Controls"
+          version="6.0.0.0"
+          processorArchitecture="*"
+          publicKeyToken="6595b64144ccf1df"
+          language="*"/>
+    </dependentAssembly>
+  </dependency>
+
+  <!-- Per-Monitor-V2 DPI awareness so the keypad stays crisp on high-DPI displays -->
+  <application xmlns="urn:schemas-microsoft-com:asm.v3">
+    <windowsSettings xmlns:ws2="http://schemas.microsoft.com/SMI/2016/WindowsSettings">
+      <ws2:dpiAwareness>PerMonitorV2</ws2:dpiAwareness>
+    </windowsSettings>
+  </application>
+
+  <!-- Marks the app as Windows 10/11 compatible for shell behaviors -->
+  <compatibility xmlns="urn:schemas-microsoft-com:compatibility.v1">
+    <application>
+      <supportedOS Id="{8e0f7a12-bfb3-4fe8-b9a5-48fd50a15a9a}"/> <!-- Windows 10/11 -->
+    </application>
+  </compatibility>
+</assembly>

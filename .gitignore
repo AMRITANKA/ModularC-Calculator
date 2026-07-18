@@ -1,0 +1,99 @@
+# --- Build directories ---
+build/
+out/
+cmake-build-*/
+bin/
+obj/
+
+# --- CMake generated files ---
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+install_manifest.txt
+Makefile
+*.cmake
+!CMakeLists.txt
+
+# --- MSVC / Visual Studio ---
+.vs/
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.ncb
+*.opensdf
+*.sdf
+*.cachefile
+*.VC.db
+*.VC.opendb
+ipch/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+Win32/
+ARM/
+ARM64/
+*.aps
+*.pch
+*.vspscc
+*.vssscc
+*.tlog
+*.lastbuildstate
+*.unsuccessfulbuild
+*.idb
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.pch
+*.ipdb
+*.iobj
+
+# --- MinGW / GCC / Clang ---
+*.o
+*.obj
+*.a
+*.so
+*.dll
+*.dylib
+*.exe
+*.out
+
+# --- Windows resource compiler ---
+*.res
+
+# --- Qt / MOC / UIC (if added later) ---
+moc_*.cpp
+moc_*.h
+qrc_*.cpp
+ui_*.h
+*.qmlc
+*.jsc
+
+# --- IDE / Editor ---
+.idea/
+*.iml
+.vscode/
+.cache/
+.history/
+
+# --- OS generated files ---
+Thumbs.db
+ehthumbs.db
+ehthumbs_vista.db
+.DS_Store
+Desktop.ini
+$RECYCLE.BIN/
+
+# --- Logs / temp ---
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+*~
